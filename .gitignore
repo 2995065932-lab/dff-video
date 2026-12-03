@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Local agent skills and backups (not needed to render the video)
+.agents
+.claude
+skills-lock.json
+*.bak
