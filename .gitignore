@@ -11,3 +11,9 @@ out
 .claude
 skills-lock.json
 *.bak
+
+# Temporary upload helpers
+_*.json
+payload_tmp.json
+*_upload.py
+push_workflow.py
